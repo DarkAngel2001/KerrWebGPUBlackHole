@@ -170,8 +170,6 @@ python server.py
 ```
 ## 9. System Requirements
 
-## 1. Hardware Requirements
-
 ### Minimum Requirements
 * **GPU:** Integrated Graphics supporting WebGPU / Direct3D 12 / Vulkan / Metal (e.g., Intel UHD Graphics 620, AMD Radeon Vega 8, Apple M1)
 * **VRAM:** 1 GB dedicated or shared memory
