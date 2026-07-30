@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kerr Relativistic Space Renderer</title>
+    <style>
+        body { margin: 0; background: #050505; color: #e0e0e0; font-family: monospace; overflow: hidden; }
+        #canvas { width: 100vw; height: 100vh; display: block; }
+        #ui { position: absolute; top: 15px; left: 15px; background: rgba(10, 10, 10, 0.85); 
+               padding: 20px; border-radius: 6px; border: 1px solid #333; pointer-events: auto; }
+        .control-group { margin-bottom: 12px; }
+        label { display: inline-block; width: 90px; color: #aaa; }
+        span { font-weight: bold; color: #00ffcc; }
+        button { background: #222; color: #fff; border: 1px solid #444; padding: 6px 12px; 
+                 cursor: pointer; border-radius: 4px; font-family: monospace; }
+        button:hover { background: #333; border-color: #00ffcc; }
+    </style>
+</head>
+<body>
+    <canvas id="canvas"></canvas>
+    <div id="ui">
+        <h3>Kerr WebGPU Engine</h3>
+        <hr style="border-color: #222; margin-bottom: 15px;">
+        <div class="control-group">
+            <label for="spin">Spin (a):</label>
+            <input type="range" id="spin" min="0.0" max="0.999" step="0.005" value="0.90">
+            <span id="spin-val">0.900</span>
+        </div>
+        <div class="control-group">
+            <button id="reset-btn">Reset Engine</button>
+        </div>
+        <div>Accumulated Frames: <span id="sample-count">0</span></div>
+    </div>
+    <script src="app.js" type="module"></script>
+</body>
+</html>
