@@ -168,3 +168,33 @@ python server.py
 ```
  [http://localhost:8000]
 ```
+## 9. System Requirements
+
+## 1. Hardware Requirements
+
+### Minimum Requirements
+* **GPU:** Integrated Graphics supporting WebGPU / Direct3D 12 / Vulkan / Metal (e.g., Intel UHD Graphics 620, AMD Radeon Vega 8, Apple M1)
+* **VRAM:** 1 GB dedicated or shared memory
+* **CPU:** Quad-core processor (Intel Core i3, AMD Ryzen 3, or Apple Silicon)
+* **RAM:** 8 GB System RAM
+* **Display:** 1080p resolution (1920×1080)
+
+### Recommended Requirements
+* **GPU:** Dedicated Graphics Card with native WGSL compute shader hardware acceleration (e.g., NVIDIA GeForce RTX 2060, AMD Radeon RX 6600, Apple M1 Pro/Max/Ultra or newer)
+* **VRAM:** 4 GB+ dedicated VRAM
+* **CPU:** Hexa-core processor or higher (Intel Core i5/i7, AMD Ryzen 5/7, or Apple M-Series)
+* **RAM:** 16 GB System RAM
+* **Display:** 1080p resolution (1920×1080)
+
+---
+
+## 2. Software & Runtime Environment
+
+| Category | Requirement |
+| :--- | :--- |
+| **Operating System** | Windows 10/11, macOS 11.3+ (Big Sur or later), or modern Linux |
+| **Web Browser** | Chromium-based browser (Chrome 113+, Edge 113+, Opera 99+) or Safari 18+ |
+| **Local Host Runtime** | Python 3.x (to execute `server.py` and serve `.wgsl` files with `text/plain` MIME-types) |
+| **Graphics API Drivers** | Vendor-updated drivers supporting **Direct3D 12** (Windows), **Metal** (macOS), or **Vulkan** (Linux/Windows) |
+
+---
